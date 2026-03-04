@@ -1,0 +1,17 @@
+[
+  {
+    "id": "p1",
+    "name": "Pyxis Search Engine",
+    "description": "Core search engine development and UI design"
+  },
+  {
+    "id": "p2",
+    "name": "Flood Detection System",
+    "description": "IoT and AI/ML based flood monitoring via LoRaWAN"
+  },
+  {
+    "id": "p3",
+    "name": "Screen Capture Tool",
+    "description": "Cross-platform Electron screen recording application"
+  }
+]
